@@ -20,3 +20,17 @@
 <img width="640" height="480" alt="overhead_cam" src="https://github.com/user-attachments/assets/7a7d5d6a-bff5-4429-9e97-88a19880a8b6" />
 <img width="640" height="480" alt="teleoperator_pov" src="https://github.com/user-attachments/assets/b030bd6d-0de3-4b72-aa2d-6f226a416518" />
 
+## Step 5: write move_arm.py (make the robot move)
+
+
+<img width="884" height="935" alt="Screenshot from 2026-12-28 19-23-54" src="https://github.com/user-attachments/assets/7f283ccf-3957-4e43-b392-8af48a1476b9" />
+
+
+https://github.com/user-attachments/assets/66b7db7d-91f8-4a9f-9557-8fd8d4e37788
+
+## Step 6: write cloth.py ( make cloth lie flat on ground )
+a computer can't simulate a smooth sheet directly, so we use a 15×15 grid of points connected by elastic forces, like a net.
+
+<img width="915" height="1003" alt="Screenshot from 2026-12-29 20-36-02" src="https://github.com/user-attachments/assets/03345f2b-da8d-46ca-91c0-1d8d9b370f43" />
+<img width="856" height="944" alt="Screenshot from 2026-12-29 20-37-08" src="https://github.com/user-attachments/assets/875d4e52-f782-479e-ab0c-37c52b4aeb10" />
+
