@@ -34,3 +34,10 @@ a computer can't simulate a smooth sheet directly, so we use a 15×15 grid of po
 <img width="915" height="1003" alt="Screenshot from 2026-12-29 20-36-02" src="https://github.com/user-attachments/assets/03345f2b-da8d-46ca-91c0-1d8d9b370f43" />
 <img width="856" height="944" alt="Screenshot from 2026-12-29 20-37-08" src="https://github.com/user-attachments/assets/875d4e52-f782-479e-ab0c-37c52b4aeb10" />
 
+## Step 7 : write reach.py ( reach.py -- move one gripper (left here) to a target point in space using inverse kinematics )
+
+<img width="1196" height="955" alt="Screenshot from 2026-12-30 21-06-43" src="https://github.com/user-attachments/assets/ef7e1a02-2f36-45ed-bcb8-dbc7d5880d9d" />
+<img width="1196" height="955" alt="Screenshot from 2026-12-30 21-06-55" src="https://github.com/user-attachments/assets/5aa4971b-48ca-4f3a-a4e0-a7d34eea8d34" />
+<img width="798" height="284" alt="Screenshot from 2026-12-30 21-07-05" src="https://github.com/user-attachments/assets/5c41535e-ecac-48ae-ab1e-9bd5ddc2751c" />
+
+https://github.com/user-attachments/assets/469e1d49-aa70-46ad-ab0c-2a6b5fef0a3a
