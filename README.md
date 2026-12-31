@@ -41,3 +41,10 @@ a computer can't simulate a smooth sheet directly, so we use a 15×15 grid of po
 <img width="798" height="284" alt="Screenshot from 2026-12-30 21-07-05" src="https://github.com/user-attachments/assets/5c41535e-ecac-48ae-ab1e-9bd5ddc2751c" />
 
 https://github.com/user-attachments/assets/469e1d49-aa70-46ad-ab0c-2a6b5fef0a3a
+
+## Step 8 : touch_cloth.py = correction to reach.py so that arm reaches cloth.
+
+<img width="1920" height="1080" alt="Screenshot from 2026-12-31 21-21-46" src="https://github.com/user-attachments/assets/82badb3e-6fe2-45bc-91f7-d97e78f0d9c8" />
+
+<img width="837" height="942" alt="Screenshot from 2026-12-31 21-22-23" src="https://github.com/user-attachments/assets/78170d91-c6dd-49aa-a3d2-ab6a81dd160f" />
+<img width="837" height="942" alt="Screenshot from 2026-12-31 21-22-35" src="https://github.com/user-attachments/assets/ad1d905e-1f7b-4f39-89f0-a9ca93f62abc" />
